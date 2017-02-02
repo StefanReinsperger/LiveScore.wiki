@@ -1,1 +1,5 @@
-Gefordert ist ein Live-Scoring System für den Tischtennissport in Österreich.
+Das System soll Live Scoring für Einzel-, Doppel- und Mannschaftsspiele bieten können. Die Speicherung der Daten erfolgt in einer MySQL Datenbank.
+
+Vor Beginn eines Spiels wird festgelegt, um welche Art Spiel (Einzel, Doppel, Mannschaft) es sich handelt. Danach werden die Daten der Mannschaften (Name und Logo, Aufstellung), der Spieler (Name, Trikot- und Hosenfarbe, Bild) und des Spielsystems (Mannschaftssystem, drei oder vier gewonnenen Sätze, Aufstellung) eingegeben. Danach wird festgelegt wer Anfangs Aufschlag hat. Danach wird jeder Punkt im System erfasst. Sollten gelbe oder rote Karten verteilt werden, wird dies im System auch eingegeben. Ebenfalls soll vermerkt werden, wenn ein Spieler ein Time-Out nimmt. In einer zukünftigen Version soll es möglich sein, weitere Informationen über das Spiel zu sammeln (Aufschlagfehler, Netzroller, Kantenbälle, ...).
+
+Die Anzeige soll über eine Webpage erfolgen. Diese sollte sich selbstständig aktualisieren und alle wichtigen Daten (Mannschaftspunkte, Sätze, Punkte, bereits gespielte Sätze, Namen, Logos, Bilder, Aufschlag, Time-Out) sofort anzeigen. Darunter sollen (wenn benötigt) die Mannschaftsdaten (Aufstellung) bzw. die Ergebnisse bereits gespielter Spiele angezeigt werden.
