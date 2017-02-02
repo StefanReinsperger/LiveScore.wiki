@@ -12,7 +12,6 @@ Eine Erweiterung um weitere Teile ist geplant, so z.B.:
 ## Programmierplanung
 
 * [[Projektbeschreibung]]
-* [[Rollen]]
 * [[Domänenmodell]]
 * [[Anforderungen]]
 * [[Anwendungsfallbeschreibungen]]
