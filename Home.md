@@ -9,7 +9,7 @@ Eine Erweiterung um weitere Teile ist geplant, so z.B.:
 
 * Einem Client zur Eingabe, der auch für einen Livestream verwendet werden kann
 
-== Programmierplanung ==
+## Programmierplanung
 
 * [[Projektbeschreibung]]
 * [[Rollen]]
