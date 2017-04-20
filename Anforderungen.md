@@ -19,7 +19,10 @@
 1. Die Daten aktualisieren sich selbstständig
 1. Die Auswahl des Datensatzes erfolgt über einen Parameter
 1. Wenn in einem Mannschaftsspiel zwei Spiele parallel laufen können diese sowohl parallel als auch einzeln dargestellt werden 
+1. Wenn in einem Mannschaftsspiel ein Spiel zu Ende ist wird das nächste automatisch geladen
 
 ## Datenbank
 
 1. Die Daten werden in der Datenbank gespeichert
+1. In der Datenbank kann gespeichert werden ob "Live erlaubt"
+1. In der Datenbank wird gespeichert ob "Live" oder nicht
