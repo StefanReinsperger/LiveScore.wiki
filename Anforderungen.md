@@ -1,5 +1,6 @@
 ## Eingabeseite
 
+1. Die Daten werden in der Datenbank gespeichert
 1. Es wird die Art des Spiels abgefragt
 1. Es können die Daten des Spiels eingegeben werden
 1. Es wird festgelegt wer Aufschlag hat und dieser wechselt danach immer hin und her
